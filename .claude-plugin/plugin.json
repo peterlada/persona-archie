@@ -1,6 +1,5 @@
 {
   "name": "persona-archie",
-  "version": "1.0.0",
   "description": "Maps codebases and drafts or reviews architecture diagrams and documents with the C4 model.",
   "author": {
     "name": "peterlada",
