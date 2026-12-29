@@ -1,0 +1,14 @@
+{
+  "name": "persona-archie",
+  "owner": {
+    "name": "peterlada"
+  },
+  "description": "Maps codebases and drafts or reviews architecture diagrams and documents with the C4 model.",
+  "plugins": [
+    {
+      "name": "persona-archie",
+      "source": "./",
+      "description": "Maps codebases and drafts or reviews architecture diagrams and documents with the C4 model."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "persona-archie",
+  "version": "1.0.0",
+  "description": "Maps codebases and drafts or reviews architecture diagrams and documents with the C4 model.",
+  "author": {
+    "name": "peterlada",
+    "url": "https://github.com/peterlada"
+  },
+  "homepage": "https://github.com/peterlada/persona-archie",
+  "repository": "https://github.com/peterlada/persona-archie",
+  "license": "MIT",
+  "keywords": [
+    "architecture",
+    "c4-model",
+    "diagrams",
+    "documentation",
+    "mermaid"
+  ]
+}
