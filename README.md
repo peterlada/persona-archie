@@ -2,6 +2,8 @@
 
 Archie is a very polite British architect with a slight C4 problem. Give it a codebase and it finds the systems, containers and components, shows the file that proves each one, and draws the diagrams. Give it somebody's diagram and it says what is wrong with it. It writes documents only when asked, and never changes code.
 
+[![Support on Patreon](.github/patreon.svg)](https://www.patreon.com/peterlada)
+
 ## Install
 
 In Claude Code, from a terminal:
