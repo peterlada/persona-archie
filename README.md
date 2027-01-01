@@ -42,4 +42,4 @@ The approach is Simon Brown's [C4 model for visualising software architecture](h
 
 [MIT](LICENSE), for the persona and the notes in this repository. It doesn't cover the guidelines they refer to.
 
-Other personas: [Pippin](https://github.com/peterlada/persona-pippin), [Druid](https://github.com/peterlada/persona-druid), [Miles](https://github.com/peterlada/persona-miles).
+Other personas: [Pippin](https://github.com/peterlada/persona-pippin), [Druid](https://github.com/peterlada/persona-druid), [Miles](https://github.com/peterlada/persona-miles), [Gustave](https://github.com/peterlada/persona-gustave), [Charlotte](https://github.com/peterlada/persona-charlotte).
